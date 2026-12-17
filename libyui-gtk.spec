@@ -5,7 +5,7 @@
 
 Name:		libyui-gtk
 Version:	2.52.5
-Release:	10
+Release:	11
 Summary:	UI abstraction library - GTK plugin
 License:	LGPLv2+
 Group:		System/Libraries
@@ -29,7 +29,6 @@ BuildRequires:	graphviz
 Requires:	libyui
 Requires:	gtk+3.0
 Requires:	gdk-pixbuf2.0
-Requires:	pygtk2.0
 
 %description
 %{summary}.
